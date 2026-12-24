@@ -3,6 +3,8 @@
 # ============================
 test_data.csv
 test_headers.csv
+gh-issues-loader.sh
+PHOBOS-hardening-issues.txt
 
 # ============================
 # C / CML build artifacts
