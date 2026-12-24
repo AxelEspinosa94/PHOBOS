@@ -1,5 +1,6 @@
 #include "train.h"
 
+#include <stdio.h>  // printf
 #include <stdlib.h>
 
 #include "optimizer.h"
