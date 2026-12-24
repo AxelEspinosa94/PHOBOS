@@ -175,7 +175,7 @@ the same Python process. The current API still uses unprefixed names
 Current layout:
 
 ```
-PHOBOS-ML/
+PHOBOS/
 │
 ├── include/                    # Public headers
 ├── src/                        # Engine implementation (Core + ML)
