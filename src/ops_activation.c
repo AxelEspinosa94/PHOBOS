@@ -1,6 +1,7 @@
 /* ops_activation.c — PHOBOS-ML activation ops */
 #include <math.h>    // expf
 #include <stddef.h>  // size_t
+#include <string.h>  // memcpy
 
 #include "tensor.h"
 
